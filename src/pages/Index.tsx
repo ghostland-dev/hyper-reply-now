@@ -61,13 +61,6 @@ const Index = () => {
               Voir la démo
             </Button>
           </div>
-          <div className="mt-16 max-w-4xl mx-auto p-4 bg-white rounded-lg shadow-xl border overflow-hidden">
-            <img 
-              src="https://i.imgur.com/8oxCgYs.png" 
-              alt="FastSupport Dashboard" 
-              className="rounded-md w-full h-auto shadow-lg"
-            />
-          </div>
         </div>
       </section>
       

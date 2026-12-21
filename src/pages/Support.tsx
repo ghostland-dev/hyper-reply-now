@@ -128,32 +128,32 @@ const Support = () => {
                 <VideoCard 
                   title="Présentation de FastSupport" 
                   duration="3:45"
-                  thumbnail="/placeholder.svg"
+                  thumbnail={import.meta.env.BASE_URL + "placeholder.svg"}
                 />
                 <VideoCard 
                   title="Configuration des intégrations" 
                   duration="5:20"
-                  thumbnail="/placeholder.svg"
+                  thumbnail={import.meta.env.BASE_URL + "placeholder.svg"}
                 />
                 <VideoCard 
                   title="Gestion efficace des conversations" 
                   duration="4:15"
-                  thumbnail="/placeholder.svg"
+                  thumbnail={import.meta.env.BASE_URL + "placeholder.svg"}
                 />
                 <VideoCard 
                   title="Rapports et analyses avancées" 
                   duration="6:30"
-                  thumbnail="/placeholder.svg"
+                  thumbnail={import.meta.env.BASE_URL + "placeholder.svg"}
                 />
                 <VideoCard 
                   title="Automatisations pour gagner du temps" 
                   duration="7:10"
-                  thumbnail="/placeholder.svg"
+                  thumbnail={import.meta.env.BASE_URL + "placeholder.svg"}
                 />
                 <VideoCard 
                   title="Bonnes pratiques de support client" 
                   duration="8:25"
-                  thumbnail="/placeholder.svg"
+                  thumbnail={import.meta.env.BASE_URL + "placeholder.svg"}
                 />
               </div>
             </TabsContent>
